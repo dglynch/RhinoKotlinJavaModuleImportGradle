@@ -10,6 +10,8 @@ repositories {
 }
 
 dependencies {
+    implementation("org.mozilla:rhino:1.9.1")
+
     testImplementation(kotlin("test"))
 }
 
