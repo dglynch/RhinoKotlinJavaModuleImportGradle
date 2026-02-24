@@ -1,4 +1,4 @@
-import org.mozilla.javascript.ScriptableObject;
+import module org.mozilla.rhino;
 
 public class ExampleParent extends ScriptableObject {
     @Override
